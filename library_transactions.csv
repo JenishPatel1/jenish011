@@ -1,0 +1,34 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days),User Type,Time
+T1001,05-01-2026,U101,Python Crash Course,Technology,14,Student,09:30
+T1002,12-01-2026,U102,Atomic Habits,Self-Help,10,Public,14:15
+T1003,18-01-2026,U103,The Alchemist,Fiction,7,Student,16:45
+T1004,25-01-2026,U104,Sapiens,History,21,Faculty,11:00
+T1005,02-02-2026,U101,Clean Code,Technology,18,Student,10:20
+T1006,08-02-2026,U105,A Brief History of Time,Science,12,Faculty,13:10
+T1007,14-02-2026,U102,Python Crash Course,Technology,9,Public,15:30
+T1008,20-02-2026,U106,Dune,Fiction,16,Public,17:20
+T1009,27-02-2026,U101,Atomic Habits,Self-Help,11,Student,09:50
+T1010,04-03-2026,U103,Python Crash Course,Technology,20,Student,11:40
+T1011,10-03-2026,U107,Sapiens,History,14,Student,14:00
+T1012,15-03-2026,U104,Cosmos,Science,8,Faculty,16:10
+T1013,21-03-2026,U105,The Alchemist,Fiction,13,Faculty,18:05
+T1014,28-03-2026,U102,Atomic Habits,Self-Help,15,Public,12:30
+T1015,03-04-2026,U106,Python Crash Course,Technology,7,Public,10:05
+T1016,09-04-2026,U108,A Brief History of Time,Science,19,Faculty,13:45
+T1017,14-04-2026,U101,Sapiens,History,12,Student,15:15
+T1018,21-04-2026,U103,1984,Fiction,6,Student,17:40
+T1019,26-04-2026,U107,Deep Work,Self-Help,14,Student,09:15
+T1020,02-05-2026,U105,Python Crash Course,Technology,22,Faculty,11:20
+T1021,08-05-2026,U102,The Alchemist,Fiction,10,Public,14:50
+T1022,14-05-2026,U108,Clean Code,Technology,16,Faculty,16:25
+T1023,20-05-2026,U104,Atomic Habits,Self-Help,9,Faculty,10:40
+T1024,25-05-2026,U106,Dune,Fiction,17,Public,18:15
+T1025,01-06-2026,U101,Python Crash Course,Technology,12,Student,09:45
+T1026,07-06-2026,U103,Sapiens,History,15,Student,13:20
+T1027,12-06-2026,U107,A Brief History of Time,Science,11,Student,15:05
+T1028,18-06-2026,U105,The Alchemist,Fiction,8,Faculty,17:00
+T1029,22-06-2026,U102,Atomic Habits,Self-Help,13,Public,12:15
+T1030,28-06-2026,U108,Guns Germs and Steel,History,20,Faculty,10:55
+T1031,29-06-2026,U104,Cosmos,Science,,Faculty,14:30
+T1032,30-06-2026,U103,1984,Fiction,-5,Student,16:00
+T1001,05-01-2026,U101,Python Crash Course,Technology,14,Student,09:30
