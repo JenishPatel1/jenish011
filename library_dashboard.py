@@ -30,12 +30,9 @@ class LibraryDashboard:
             print("Error: Invalid file format. Please provide a .csv file.")
             return False
 
-        if not os.path.isfile(file_path):
-            print(f"Error: File '{file_path}' not found.")
-            return False
-
+       
         
-        try:
+        
             raw_df = pd.read_csv(file_path)
         except pd.errors.EmptyDataError:
             print("Error: The CSV file is empty.")
